@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; height: 100vh; display: grid; place-items: center; background: transparent; font-family: Arial, sans-serif; }
+    .card { width: 620px; height: 340px; display: grid; place-items: center; text-align: center; color: white; background: radial-gradient(circle at 50% 28%, #176b59, #0b2e2c 42%, #071719); border: 2px solid rgba(167,243,208,.65); border-radius: 18px; box-shadow: 0 18px 45px rgba(0,0,0,.35); animation: enter .65s ease-out; }
+    .content { width: 390px; }
+    .logo { width: 104px; height: 104px; object-fit: contain; border-radius: 26px; margin-bottom: 15px; box-shadow: 0 0 0 6px rgba(167,243,208,.2); animation: logoIn .8s .1s both; }
+    h1 { margin: 0; font-size: 34px; font-weight: 900; letter-spacing: 1px; }
+    p { margin: 10px 0 24px; color: #a7f3d0; font-size: 13px; font-weight: 700; }
+    .bar { height: 8px; overflow: hidden; border-radius: 10px; background: rgba(255,255,255,.18); }
+    .bar::after { content: ''; display: block; width: 28%; height: 100%; border-radius: inherit; background: #34d399; box-shadow: 0 0 14px #34d399; animation: loading 1.45s ease-in-out infinite; }
+    .dots::after { content: ''; animation: dots 1.2s steps(4, end) infinite; }
+    @keyframes enter { from { opacity: 0; transform: scale(.9); } to { opacity: 1; transform: scale(1); } }
+    @keyframes logoIn { from { opacity: 0; transform: scale(.45) rotate(-12deg); } to { opacity: 1; transform: scale(1) rotate(0); } }
+    @keyframes loading { 0% { transform: translateX(-150%); } 60%, 100% { transform: translateX(500%); } }
+    @keyframes dots { 0% { content: ''; } 25% { content: '.'; } 50% { content: '..'; } 75%, 100% { content: '...'; } }
+  </style>
+</head>
+<body>
+  <div class="card"><div class="content">
+    <img class="logo" src="logo.jpeg" alt="Zozis" />
+    <h1>ZOZIS</h1>
+    <p>Uygulama başlatılıyor<span class="dots"></span></p>
+    <div class="bar"></div>
+  </div></div>
+</body>
+</html>
